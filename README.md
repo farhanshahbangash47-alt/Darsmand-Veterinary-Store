@@ -1,3 +1,4 @@
+
 # Assignment 4 – Advanced Android Application Development (Java + XML)
 ## Darsmand Veterinary Store (`com.example.drsamandveternierystore`)
 
@@ -136,3 +137,6 @@ Drsamandveternierystore/
 1. Open project in **Android Studio**.
 2. Sync project with Gradle files.
 3. Run on an Android Device / Emulator (Android 7.0 / Min SDK 24+).
+
+# Darsmand-Veterinary-Store
+Veterinary Store Android Application
