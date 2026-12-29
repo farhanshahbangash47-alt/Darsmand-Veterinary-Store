@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Signature Teal / Emerald Theme Colors from Design Screenshots -->
+    <color name="teal_primary">#00A884</color>
+    <color name="teal_dark">#00896C</color>
+    <color name="teal_light">#E6F7F3</color>
+    <color name="teal_accent">#00BFA5</color>
+
+    <!-- Stat Card Accent Colors -->
+    <color name="stat_teal">#0E9F6E</color>
+    <color name="stat_red">#FF5252</color>
+    <color name="stat_orange">#FFA726</color>
+    <color name="stat_cyan">#00BFA5</color>
+    <color name="stat_yellow_bg">#FFF3C4</color>
+    <color name="stat_yellow_text">#D97706</color>
+
+    <!-- UI Surface & Text Colors -->
+    <color name="bg_screen">#F4F6F8</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="text_primary">#111928</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+
+    <!-- Action & Badge Colors -->
+    <color name="btn_yellow">#F59E0B</color>
+    <color name="btn_red">#EF4444</color>
+    <color name="btn_green">#10B981</color>
+    <color name="border_light">#E5E7EB</color>
+</resources>

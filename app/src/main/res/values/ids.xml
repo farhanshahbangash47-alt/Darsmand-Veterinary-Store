@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="context_view_details" type="id" />
+    <item name="context_edit_product" type="id" />
+    <item name="context_delete_product" type="id" />
+</resources>
